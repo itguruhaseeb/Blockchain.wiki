@@ -14,3 +14,6 @@ Welcome to the Blockchain wiki!
 
 <p><b>Launching Spyder and working with blockchain.py</b></p>
 <p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/spyder.png" title="Spyder IDE and blockchain.py"/></p>
+
+<p><b>Running blockchain.py</b></p>
+<p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/run-blockchain.png" title="Running blockchain.py"/></p>
