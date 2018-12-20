@@ -17,3 +17,15 @@ Welcome to the Blockchain wiki!
 
 <p><b>Running blockchain.py</b></p>
 <p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/doc-images/run-blockchain.png" title="Running blockchain.py"/></p>
+
+<p><b>Postman Collection API</b></p>
+
+<p><b>1.Get Blockchain</b></p>
+<p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/doc-images/getchain.png" title="Get Blockchain"/>
+
+<p><b>2.Create/Mine Block</b></p>
+<p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/doc-images/mineblock.png" title="Mine Block"/>
+
+<p><b>3.Validate Blockchain</b></p>
+<p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/doc-images/validchain.png" title="Validate Blockchain"/>
+
