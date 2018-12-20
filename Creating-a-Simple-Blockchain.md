@@ -12,3 +12,5 @@ Welcome to the Blockchain wiki!
 <p><b>Working with Anaconda and Spyder</b></p>
 <p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/anaconda.png" title="Anaconda IDE"/></p>
 
+<p><b>Launching Spyder and working with blockchain.py</b></p>
+<p><img src="https://github.com/itguruhaseeb/Blockchain/blob/master/spyder.png" title="Spyder IDE and blockchain.py"/></p>
